@@ -1,0 +1,9 @@
+numpy
+scipy
+matplotlib
+shapely>=2.0
+scikit-image
+trimesh
+mapbox_earcut
+manifold3d
+pytest
